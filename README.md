@@ -126,7 +126,7 @@ Overall, Barcelona can be considered **strong contenders**, though not without r
 ## Project Structure
 
 - `ucl_data(Sheet1).csv` → Dataset  
-- Notebook / Script → Data analysis and visualisation  
+- `analysis.ipynb` → Data analysis and visualisation  
 - `README.md` → Project documentation  
 
 ---
@@ -136,3 +136,8 @@ Overall, Barcelona can be considered **strong contenders**, though not without r
 - The dataset is intentionally limited to three seasons to maintain a controlled comparison.
 - Filtering UCL winners automatically returns the last two winners due to this scope.
 - The analysis focuses on performance metrics rather than points-based systems, as knockout-stage matches do not follow a league structure.
+
+  ## Author
+
+**Joseph Rgbejule**   
+Project: Barcelona UCL Analysis (2025/26)
